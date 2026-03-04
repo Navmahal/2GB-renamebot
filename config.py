@@ -4,8 +4,8 @@ id_pattern = re.compile(r'^.\d+$')
 
 class Config(object):
     # pyro client config
-    API_ID    = os.environ.get("API_ID", "25208597")
-    API_HASH  = os.environ.get("API_HASH", "e99c3c5693d6d23a143b6ce760b7a6de")
+    API_ID    = os.environ.get("API_ID", "29453152")
+    API_HASH  = os.environ.get("API_HASH", "2302adc174dbc954ae5081eda5131166")
     BOT_TOKEN = os.environ.get("BOT_TOKEN", "") 
    
     # database config
@@ -15,12 +15,12 @@ class Config(object):
     # other configs
     BOT_UPTIME  = time.time()
     START_PIC   = os.environ.get("START_PIC", "https://envs.sh/jUp.jpg")
-    ADMIN = [int(admin) if id_pattern.search(admin) else admin for admin in os.environ.get('ADMIN', '6541030917').split()]
+    ADMIN = [int(admin) if id_pattern.search(admin) else admin for admin in os.environ.get('ADMIN', '1052054451').split()]
 
     # channels logs
     FORCE_SUB   = os.environ.get("FORCE_SUB", "public_149") 
-    LOG_CHANNEL = int(os.environ.get("LOG_CHANNEL", "-1002236274426"))
-    BIN_CHANNEL = int(os.environ.get("BIN_CHANNEL", "-1002465511950"))
+    LOG_CHANNEL = int(os.environ.get("LOG_CHANNEL", "-1003694223366"))
+    BIN_CHANNEL = int(os.environ.get("BIN_CHANNEL", "-1003694223366"))
 
     # wes response configuration     
     WEBHOOK = bool(os.environ.get("WEBHOOK", True))
